@@ -1,9 +1,9 @@
 ## Tracker report
 Tried to test 200 domains<br>
-143 domains tested <br>
-Failed to test 7 domains <br>
+144 domains tested <br>
+Failed to test 6 domains <br>
 39 of the domains tested used known trackers <br>
-139 of the domains tested supported HTTPS <br>
+140 of the domains tested supported HTTPS <br>
 
 
 ### Individual domain statistics: 
@@ -91,6 +91,13 @@ HTTPS: True <br>
 Known trackers: True <br>
 Number of trackers detected: 1 <br>
 Response encoding: utf-8 <br>
+
+
+#### astrumu.io
+HTTPS: True <br>
+Known trackers: False <br>
+Number of trackers detected: 0 <br>
+Response encoding: UTF-8 <br>
 
 
 #### azure.com
@@ -482,7 +489,7 @@ Response encoding: ISO-8859-1 <br>
 HTTPS: True <br>
 Known trackers: False <br>
 Number of trackers detected: 0 <br>
-Response encoding: utf-8 <br>
+Response encoding: ISO-8859-1 <br>
 
 
 #### lencr.org
@@ -732,9 +739,9 @@ Response encoding: utf-8 <br>
 
 #### scorecardresearch.com
 HTTPS: True <br>
-Known trackers: True <br>
-Number of trackers detected: 3 <br>
-Response encoding: utf-8 <br>
+Known trackers: False <br>
+Number of trackers detected: 0 <br>
+Response encoding: ISO-8859-1 <br>
 
 
 #### sentry.io
@@ -949,9 +956,9 @@ Response encoding: utf-8 <br>
 
 #### wordpress.org
 HTTPS: True <br>
-Known trackers: False <br>
-Number of trackers detected: 0 <br>
-Response encoding: ISO-8859-1 <br>
+Known trackers: True <br>
+Number of trackers detected: 3 <br>
+Response encoding: UTF-8 <br>
 
 
 #### workers.dev
@@ -1010,7 +1017,7 @@ Number of trackers detected: 4 <br>
 Response encoding: ISO-8859-1 <br>
 ### Statistics for each tracker
 `amazonwebservicesinc.tt.omtrdc.net`: 1<br>
-`www.googletagmanager.com`: 21<br>
+`www.googletagmanager.com`: 22<br>
 `analytics.archive.org`: 1<br>
 `cdn.optimizely.com`: 6<br>
 `tpc.googlesyndication.com`: 2<br>
@@ -1024,12 +1031,12 @@ Response encoding: ISO-8859-1 <br>
 `js-sec.indexww.com`: 2<br>
 `static.adsafeprotected.com`: 2<br>
 `www.google-analytics.com`: 2<br>
-`stats.wp.com`: 4<br>
+`stats.wp.com`: 5<br>
 `tags.tiqcdn.com`: 1<br>
 `script.crazyegg.com`: 1<br>
 `ciscosystemsinc.tt.omtrdc.net`: 2<br>
 `bat.bing.com`: 4<br>
-`sb.scorecardresearch.com`: 5<br>
+`sb.scorecardresearch.com`: 4<br>
 `static.cloudflareinsights.com`: 1<br>
 `googletagmanager.com`: 1<br>
 `google-analytics.com`: 1<br>

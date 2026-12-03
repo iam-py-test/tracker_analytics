@@ -3103,3 +3103,4 @@ www.hcaptcha.com
 js.hcaptcha.com
 corpsites-sw.geo.kaspersky.com
 mip.web.unity.com
+img.imgsmail.ru
