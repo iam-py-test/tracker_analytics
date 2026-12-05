@@ -3104,3 +3104,4 @@ js.hcaptcha.com
 corpsites-sw.geo.kaspersky.com
 mip.web.unity.com
 img.imgsmail.ru
+ws.ep-e908141b0.bidi.amazon.dev
