@@ -1,19 +1,12 @@
 ## Tracker report
 Tried to test 200 domains<br>
-142 domains tested <br>
+141 domains tested <br>
 Failed to test 8 domains <br>
-39 of the domains tested used known trackers <br>
-139 of the domains tested supported HTTPS <br>
+38 of the domains tested used known trackers <br>
+138 of the domains tested supported HTTPS <br>
 
 
 ### Individual domain statistics: 
-
-
-#### adobe.com
-HTTPS: True <br>
-Known trackers: False <br>
-Number of trackers detected: 0 <br>
-Response encoding: ISO-8859-1 <br>
 
 
 #### adobe.io
@@ -475,7 +468,7 @@ Response encoding: ISO-8859-1 <br>
 HTTPS: True <br>
 Known trackers: False <br>
 Number of trackers detected: 0 <br>
-Response encoding: utf-8 <br>
+Response encoding: ISO-8859-1 <br>
 
 
 #### lencr.org
@@ -615,7 +608,7 @@ Response encoding: utf-8 <br>
 HTTPS: True <br>
 Known trackers: False <br>
 Number of trackers detected: 0 <br>
-Response encoding: ISO-8859-1 <br>
+Response encoding: utf-8 <br>
 
 
 #### okcdn.ru
@@ -723,13 +716,6 @@ Number of trackers detected: 0 <br>
 Response encoding: utf-8 <br>
 
 
-#### scorecardresearch.com
-HTTPS: True <br>
-Known trackers: False <br>
-Number of trackers detected: 0 <br>
-Response encoding: ISO-8859-1 <br>
-
-
 #### sentry.io
 HTTPS: True <br>
 Known trackers: True <br>
@@ -749,6 +735,13 @@ HTTPS: True <br>
 Known trackers: True <br>
 Number of trackers detected: 1 <br>
 Response encoding: utf-8 <br>
+
+
+#### skyhigh.cloud
+HTTPS: True <br>
+Known trackers: False <br>
+Number of trackers detected: 0 <br>
+Response encoding: ISO-8859-1 <br>
 
 
 #### skype.com
@@ -942,9 +935,9 @@ Response encoding: utf-8 <br>
 
 #### wordpress.org
 HTTPS: True <br>
-Known trackers: True <br>
-Number of trackers detected: 3 <br>
-Response encoding: UTF-8 <br>
+Known trackers: False <br>
+Number of trackers detected: 0 <br>
+Response encoding: ISO-8859-1 <br>
 
 
 #### workers.dev
@@ -1003,7 +996,7 @@ Number of trackers detected: 4 <br>
 Response encoding: ISO-8859-1 <br>
 ### Statistics for each tracker
 `amazonwebservicesinc.tt.omtrdc.net`: 1<br>
-`www.googletagmanager.com`: 22<br>
+`www.googletagmanager.com`: 20<br>
 `analytics.archive.org`: 1<br>
 `cdn.optimizely.com`: 6<br>
 `tpc.googlesyndication.com`: 2<br>
@@ -1017,7 +1010,7 @@ Response encoding: ISO-8859-1 <br>
 `js-sec.indexww.com`: 2<br>
 `static.adsafeprotected.com`: 2<br>
 `www.google-analytics.com`: 2<br>
-`stats.wp.com`: 5<br>
+`stats.wp.com`: 4<br>
 `tags.tiqcdn.com`: 1<br>
 `script.crazyegg.com`: 1<br>
 `ciscosystemsinc.tt.omtrdc.net`: 2<br>
