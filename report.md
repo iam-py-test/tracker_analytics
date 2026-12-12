@@ -1,9 +1,9 @@
 ## Tracker report
 Tried to test 200 domains<br>
-144 domains tested <br>
-Failed to test 7 domains <br>
-38 of the domains tested used known trackers <br>
-140 of the domains tested supported HTTPS <br>
+143 domains tested <br>
+Failed to test 8 domains <br>
+37 of the domains tested used known trackers <br>
+139 of the domains tested supported HTTPS <br>
 
 
 ### Individual domain statistics: 
@@ -468,7 +468,7 @@ Response encoding: utf-8 <br>
 HTTPS: True <br>
 Known trackers: True <br>
 Number of trackers detected: 1 <br>
-Response encoding: UTF-8 <br>
+Response encoding: ISO-8859-1 <br>
 
 
 #### ipify.org
@@ -779,13 +779,6 @@ Number of trackers detected: 0 <br>
 Response encoding: UTF-8 <br>
 
 
-#### soundcloud.com
-HTTPS: True <br>
-Known trackers: True <br>
-Number of trackers detected: 4 <br>
-Response encoding: ISO-8859-1 <br>
-
-
 #### spotify.com
 HTTPS: True <br>
 Known trackers: False <br>
@@ -1036,14 +1029,12 @@ Response encoding: ISO-8859-1 <br>
 `script.crazyegg.com`: 1<br>
 `ciscosystemsinc.tt.omtrdc.net`: 2<br>
 `bat.bing.com`: 4<br>
-`sb.scorecardresearch.com`: 4<br>
+`sb.scorecardresearch.com`: 3<br>
 `static.cloudflareinsights.com`: 1<br>
 `googletagmanager.com`: 1<br>
 `google-analytics.com`: 1<br>
-`secure.quantserve.com`: 1<br>
-`ssl.google-analytics.com`: 2<br>
-`pixel.quantserve.com`: 1<br>
 `target.microsoft.com`: 1<br>
 `microsoftmscompoc.tt.omtrdc.net`: 1<br>
+`ssl.google-analytics.com`: 1<br>
 `t.co`: 1<br>
 `logx.optimizely.com`: 1<br>
