@@ -1,19 +1,12 @@
 ## Tracker report
 Tried to test 200 domains<br>
 143 domains tested <br>
-Failed to test 8 domains <br>
+Failed to test 9 domains <br>
 37 of the domains tested used known trackers <br>
 139 of the domains tested supported HTTPS <br>
 
 
 ### Individual domain statistics: 
-
-
-#### adobe.com
-HTTPS: True <br>
-Known trackers: False <br>
-Number of trackers detected: 0 <br>
-Response encoding: ISO-8859-1 <br>
 
 
 #### adobe.io
@@ -779,6 +772,13 @@ Number of trackers detected: 0 <br>
 Response encoding: UTF-8 <br>
 
 
+#### soundcloud.com
+HTTPS: True <br>
+Known trackers: True <br>
+Number of trackers detected: 4 <br>
+Response encoding: ISO-8859-1 <br>
+
+
 #### spotify.com
 HTTPS: True <br>
 Known trackers: False <br>
@@ -949,9 +949,9 @@ Response encoding: utf-8 <br>
 
 #### wordpress.org
 HTTPS: True <br>
-Known trackers: True <br>
-Number of trackers detected: 3 <br>
-Response encoding: UTF-8 <br>
+Known trackers: False <br>
+Number of trackers detected: 0 <br>
+Response encoding: ISO-8859-1 <br>
 
 
 #### workers.dev
@@ -1010,7 +1010,7 @@ Number of trackers detected: 4 <br>
 Response encoding: ISO-8859-1 <br>
 ### Statistics for each tracker
 `amazonwebservicesinc.tt.omtrdc.net`: 1<br>
-`www.googletagmanager.com`: 22<br>
+`www.googletagmanager.com`: 20<br>
 `analytics.archive.org`: 1<br>
 `cdn.optimizely.com`: 6<br>
 `tpc.googlesyndication.com`: 2<br>
@@ -1024,17 +1024,19 @@ Response encoding: ISO-8859-1 <br>
 `js-sec.indexww.com`: 2<br>
 `static.adsafeprotected.com`: 2<br>
 `www.google-analytics.com`: 2<br>
-`stats.wp.com`: 5<br>
+`stats.wp.com`: 4<br>
 `tags.tiqcdn.com`: 1<br>
 `script.crazyegg.com`: 1<br>
 `ciscosystemsinc.tt.omtrdc.net`: 2<br>
 `bat.bing.com`: 4<br>
-`sb.scorecardresearch.com`: 3<br>
+`sb.scorecardresearch.com`: 4<br>
 `static.cloudflareinsights.com`: 1<br>
 `googletagmanager.com`: 1<br>
 `google-analytics.com`: 1<br>
+`secure.quantserve.com`: 1<br>
+`ssl.google-analytics.com`: 2<br>
+`pixel.quantserve.com`: 1<br>
 `target.microsoft.com`: 1<br>
 `microsoftmscompoc.tt.omtrdc.net`: 1<br>
-`ssl.google-analytics.com`: 1<br>
 `t.co`: 1<br>
 `logx.optimizely.com`: 1<br>
