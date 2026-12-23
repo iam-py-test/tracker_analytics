@@ -1,7 +1,7 @@
 ## Tracker report
 Tried to test 200 domains<br>
 143 domains tested <br>
-Failed to test 9 domains <br>
+Failed to test 8 domains <br>
 34 of the domains tested used known trackers <br>
 139 of the domains tested supported HTTPS <br>
 
@@ -293,7 +293,7 @@ Response encoding: utf-8 <br>
 HTTPS: True <br>
 Known trackers: False <br>
 Number of trackers detected: 0 <br>
-Response encoding: UTF-8 <br>
+Response encoding: utf-8 <br>
 
 
 #### facebook.com
@@ -461,7 +461,7 @@ Response encoding: utf-8 <br>
 HTTPS: True <br>
 Known trackers: True <br>
 Number of trackers detected: 1 <br>
-Response encoding: UTF-8 <br>
+Response encoding: ISO-8859-1 <br>
 
 
 #### ipify.org
@@ -555,6 +555,13 @@ Number of trackers detected: 0 <br>
 Response encoding: UTF-8 <br>
 
 
+#### netcraze.io
+HTTPS: True <br>
+Known trackers: False <br>
+Number of trackers detected: 0 <br>
+Response encoding: ISO-8859-1 <br>
+
+
 #### netflix.com
 HTTPS: True <br>
 Known trackers: False <br>
@@ -615,7 +622,7 @@ Response encoding: utf-8 <br>
 HTTPS: True <br>
 Known trackers: False <br>
 Number of trackers detected: 0 <br>
-Response encoding: ISO-8859-1 <br>
+Response encoding: utf-8 <br>
 
 
 #### okcdn.ru
@@ -686,13 +693,6 @@ HTTPS: True <br>
 Known trackers: False <br>
 Number of trackers detected: 0 <br>
 Response encoding: None <br>
-
-
-#### quickconnect.to
-HTTPS: True <br>
-Known trackers: False <br>
-Number of trackers detected: 0 <br>
-Response encoding: ISO-8859-1 <br>
 
 
 #### reddit.com
