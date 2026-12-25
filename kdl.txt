@@ -3115,3 +3115,6 @@ cf-main.zdassets.com
 atm2.common.mira.tm.svc.cloud.microsoft
 accdn-usea1.lpsnmedia.net
 usea1.lptag.liveperson.net
+mobile.de
+e25563.dscd.akamaiedge.net
+static.classistatic.de
