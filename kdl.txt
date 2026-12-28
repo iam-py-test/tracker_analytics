@@ -3118,3 +3118,4 @@ usea1.lptag.liveperson.net
 mobile.de
 e25563.dscd.akamaiedge.net
 static.classistatic.de
+max.com
