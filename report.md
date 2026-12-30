@@ -1,12 +1,19 @@
 ## Tracker report
 Tried to test 200 domains<br>
-143 domains tested <br>
-Failed to test 9 domains <br>
-33 of the domains tested used known trackers <br>
-138 of the domains tested supported HTTPS <br>
+144 domains tested <br>
+Failed to test 8 domains <br>
+34 of the domains tested used known trackers <br>
+139 of the domains tested supported HTTPS <br>
 
 
 ### Individual domain statistics: 
+
+
+#### adobe.com
+HTTPS: True <br>
+Known trackers: False <br>
+Number of trackers detected: 0 <br>
+Response encoding: ISO-8859-1 <br>
 
 
 #### adobe.io
@@ -41,7 +48,7 @@ Response encoding: utf-8 <br>
 HTTPS: True <br>
 Known trackers: False <br>
 Number of trackers detected: 0 <br>
-Response encoding: UTF-8 <br>
+Response encoding: ISO-8859-1 <br>
 
 
 #### android.com
@@ -718,8 +725,8 @@ Response encoding: ISO-8859-1 <br>
 
 #### roblox.com
 HTTPS: True <br>
-Known trackers: False <br>
-Number of trackers detected: 0 <br>
+Known trackers: True <br>
+Number of trackers detected: 1 <br>
 Response encoding: utf-8 <br>
 
 
@@ -1010,7 +1017,7 @@ Number of trackers detected: 4 <br>
 Response encoding: ISO-8859-1 <br>
 ### Statistics for each tracker
 `amazonwebservicesinc.tt.omtrdc.net`: 1<br>
-`www.googletagmanager.com`: 19<br>
+`www.googletagmanager.com`: 20<br>
 `analytics.archive.org`: 1<br>
 `cdn.optimizely.com`: 6<br>
 `tpc.googlesyndication.com`: 2<br>
